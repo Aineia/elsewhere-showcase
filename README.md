@@ -10,7 +10,10 @@ realistically move there.
 
 **[Open the live map](https://elsewhere.revonatio.workers.dev)**
 
-![Elsewhere world map](elsewhere.png)
+<video src="https://github.com/user-attachments/assets/d8844785-3dca-42ab-be27-e4adfe39dc8d" controls muted playsinline></video>
+
+A 73-second tour of take-home pay, passport-specific visa routes and the
+sources behind every result.
 
 ## What it helps you understand
 
