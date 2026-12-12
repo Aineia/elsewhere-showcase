@@ -39,6 +39,17 @@ authority.
 There is no account or paywall. Comparisons and selected profile details are
 handled in the browser, and analytics are cookieless.
 
+## Design and build
+
+Elsewhere combines product design, UX and AI-assisted engineering. The work
+includes the interaction model, visual system, responsive map, city and country
+panels, salary and buying-power comparisons, tax calculations, profile-specific
+visa routes and a data-review workflow.
+
+The interface is built with Astro, React, TypeScript and MapLibre. Country data
+is prepared through a Python pipeline, rebuilt into static files, reviewed
+locally and deployed through Cloudflare.
+
 ## Current stage
 
 Elsewhere is under active development. Countries are added and reviewed in
