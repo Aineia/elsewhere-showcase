@@ -10,10 +10,11 @@ realistically move there.
 
 **[Open the live map](https://elsewhere.revonatio.workers.dev)**
 
-<video src="https://github.com/user-attachments/assets/d8844785-3dca-42ab-be27-e4adfe39dc8d" controls muted playsinline></video>
+[![Animated preview of Elsewhere: the grass greener, then take-home pay in New York, London, Shanghai and Dubai](elsewhere-promo-preview.gif)](https://github.com/user-attachments/assets/d8844785-3dca-42ab-be27-e4adfe39dc8d)
 
-A 73-second tour of take-home pay, passport-specific visa routes and the
-sources behind every result.
+[Watch the full 73-second promo](https://github.com/user-attachments/assets/d8844785-3dca-42ab-be27-e4adfe39dc8d),
+covering take-home pay, passport-specific visa routes and the sources behind
+every result.
 
 ## What it helps you understand
 
